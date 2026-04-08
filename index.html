@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIEN CHESS HUB 👽</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', system-ui, sans-serif;
+            background: #f8f9fa;
+        }
+
+        .main-wrapper {
+            width: 100%;
+            max-width: 1200px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(90deg, #0a1428, #1e2a5e);
+            padding: 18px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 29px;
+            font-weight: 900;
+            background: linear-gradient(90deg, #00f0ff, #87cefa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 3px;
+            margin: 0;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 15px 20px;
+            background: white;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .tab-btn {
+            padding: 12px 26px;
+            border: none;
+            border-radius: 50px;
+            font-size: 15.5px;
+            font-weight: 700;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .tab-btn.active {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(0, 212, 255, 0.5);
+        }
+
+        /* Gradient tabs like JioHotstar */
+        #tab0 { background: linear-gradient(90deg, #00d4ff, #0099ff); }
+        #tab1 { background: linear-gradient(90deg, #ff00cc, #ff66aa); }
+        #tab2 { background: linear-gradient(90deg, #00ff88, #00cc66); }
+        #tab3 { background: linear-gradient(90deg, #ffaa00, #ff6600); }
+        #tab4 { background: linear-gradient(90deg, #aa66ff, #6633cc); }
+
+        .content-area {
+            padding: 30px 25px;
+            background: white;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section {
+            background: #f0f8ff;
+            border: 2px solid #87cefa;
+            border-radius: 20px;
+            padding: 22px;
+            margin-bottom: 30px;
+        }
+
+        iframe {
+            width: 100%;
+            border: none;
+            border-radius: 16px;
+            overflow: hidden;
+        }
+
+        .quick-link {
+            display: block;
+            margin: 12px 0;
+            padding: 16px 20px;
+            background: white;
+            border: 1px solid #87cefa;
+            border-radius: 16px;
+            text-decoration: none;
+            color: #0a2350;
+            font-weight: 600;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+        }
+
+        .leader {
+            text-align: center;
+            margin: 25px 0 40px;
+        }
+
+        .leader img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 6px solid #ffffff;
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #1e7fd6;
+            font-size: 13.5px;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1 class="logo">ALIEN CHESS HUB 👽</h1>
+        </div>
+
+        <!-- TABS -->
+        <div class="tabs">
+            <button id="tab0" class="tab-btn active" onclick="switchTab(0)">🏠 Home</button>
+            <button id="tab1" class="tab-btn" onclick="switchTab(1)">👽 Newest Aliens</button>
+            <button id="tab2" class="tab-btn" onclick="switchTab(2)">🚀 Club Events</button>
+            <button id="tab3" class="tab-btn" onclick="switchTab(3)">📈 Growth</button>
+            <button id="tab4" class="tab-btn" onclick="switchTab(4)">🔗 Quick Links</button>
+        </div>
+
+        <!-- CONTENT AREA -->
+        <div class="content-area">
+
+            <!-- HOME -->
+            <div id="content0" class="tab-content active">
+                <div class="leader">
+                    <img src="https://images.chesscomfiles.com/uploads/v1/user/438645327.a31069f2.200x200o.f0f164581df8.png" alt="Leader">
+                    <div style="font-size: 20px; font-weight: 800; color: #1e3a6e; margin-top: 15px;">@1_2-ChessGoat</div>
+                    <div style="color: #00aaff; font-weight: bold; margin-top: 4px;">LEADER &amp; FOUNDER</div>
+                </div>
+                <h2 style="text-align: center; color: #0f2b5c; font-size: 28px;">Welcome to the Alien Chess Hub 👽</h2>
+                <p style="text-align: center; color: #555; font-size: 16px;">Est. May 24th, 2025 • Strategy • Style • Alien Vibes</p>
+            </div>
+
+            <!-- NEWEST MEMBERS -->
+            <div id="content1" class="tab-content">
+                <div class="section">
+                    <h2 style="text-align:center; color:#0f2b5c;">👽 Welcome Our Newest Aliens 👽</h2>
+                    <iframe src="https://chatgpt758.github.io/respository-name/////" height="420"></iframe>
+                </div>
+            </div>
+
+            <!-- CLUB EVENTS -->
+            <div id="content2" class="tab-content">
+                <div class="section">
+                    <h2 style="text-align:center; color:#0f2b5c;">🚀 Next Club Events 👽</h2>
+                    <p style="text-align:center; color:#0066cc; font-weight:600; margin-bottom:15px;">
+                        Upcoming tournaments, streams &amp; alien chess battles
+                    </p>
+                    <iframe src="https://chatgpt758.github.io/andi/////////" height="480"></iframe>
+                </div>
+            </div>
+
+            <!-- CLUB GROWTH -->
+            <div id="content3" class="tab-content">
+                <div class="section">
+                    <h2 style="text-align:center; color:#0f2b5c;">📈 Club Growth</h2>
+                    <iframe src="https://chatgpt758.github.io/pokpok///////" height="460"></iframe>
+                </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div id="content4" class="tab-content">
+                <div class="section">
+                    <h2 style="text-align:center; color:#0f2b5c;">🔗 Quick Links</h2>
+                    <a href="https://www.chess.com/clubs/forum/view/partnerships-39" class="quick-link">🤝 Partnerships</a>
+                    <a href="https://smartpolls.co.uk/p/148357" class="quick-link">⭐ Rate Our Club</a>
+                    <a href="https://www.chesscompass.com/puzzle" class="quick-link">🧩 Daily Puzzles</a>
+                    <a href="https://chatgpt758.github.io/ghopghop/" class="quick-link">📊 Club Stats</a>
+                    <a href="https://www.chess.com/clubs/forum/view/rules-and-consequences-4" class="quick-link">📜 Rules &amp; Consequences</a>
+                    <a href="https://www.chess.com/clubs/events/alien-chess-hub" class="quick-link">📅 All Events</a>
+                    <a href="https://www.chess.com/club/alien-chess-hub-tournament-club" class="quick-link">🥇 Tournament Club</a>
+                    <a href="https://www.chess.com/club/alien-chess-hub-headquarters" class="quick-link">🛸 Headquarters</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            ✨ Strategy • Style • Alien Vibes ✨<br>
+            Alien Chess Hub © 2025-2026
+        </div>
+
+    </div>
+
+    <script>
+        function switchTab(n) {
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.getElementById('content' + n).classList.add('active');
+
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById('tab' + n).classList.add('active');
+        }
+    </script>
+</body>
+</html>
